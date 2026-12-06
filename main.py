@@ -87,3 +87,4 @@ while True:
 print(f"done: {g.get('wins')} won, {g.get('draws')} drawn, {g.get('losses')} lost", file=sys.stderr)
 # Optimization update
 # turn 2
+# turn 3
