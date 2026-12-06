@@ -7,3 +7,4 @@
 An optimized Python checkers engine for the make.fun bounty.
 
 Run: `python3 main.py`
+# Checkers Engine v2 - Optimized
