@@ -94,3 +94,4 @@ print(f"done: {g.get('wins')} won, {g.get('draws')} drawn, {g.get('losses')} los
 # turn 7: adding alpha-beta
 # turn 8: adding evaluation function
 # turn 9: performance tuning
+# turn 10: final check
