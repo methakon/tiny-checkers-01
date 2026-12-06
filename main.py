@@ -92,3 +92,4 @@ print(f"done: {g.get('wins')} won, {g.get('draws')} drawn, {g.get('losses')} los
 # turn 5
 # turn 6: start of search implementation
 # turn 7: adding alpha-beta
+# turn 8: adding evaluation function
