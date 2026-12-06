@@ -86,3 +86,4 @@ while True:
     print(f"game {g['game']}: {g['outcome']} by {g['reason']}", file=sys.stderr)
 print(f"done: {g.get('wins')} won, {g.get('draws')} drawn, {g.get('losses')} lost", file=sys.stderr)
 # Optimization update
+# turn 2
