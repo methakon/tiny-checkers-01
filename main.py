@@ -63,7 +63,7 @@ def squares(move):
 
 
 def choose(position, legal):
-    """The legal move that takes the most, with the fixed tie-break."""
+    """The legal move that takes the most pieces, with the fixed tie-break."""
     board = board_of(position)
 
     def rank(move):
@@ -85,3 +85,4 @@ while True:
         g = post("/move", {"game": g["game"], "move": choose(g["position"], g["legal_moves"])})
     print(f"game {g['game']}: {g['outcome']} by {g['reason']}", file=sys.stderr)
 print(f"done: {g.get('wins')} won, {g.get('draws')} drawn, {g.get('losses')} lost", file=sys.stderr)
+# Optimization update
